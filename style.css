@@ -1,0 +1,13 @@
+.mycard{
+ height: 600px;
+width: 20%;
+margin: 100px;
+text-align: center;
+border-radius: 30px;
+border: solid rgb(21, 22, 19);
+padding: 60px;
+background-color: rgb(243, 245, 141);
+color: rgb(67, 25, 250);
+display: flex;
+
+}
